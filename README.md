@@ -1,3 +1,5 @@
+5 décembre 2026 : ajout d'un PDF sur le discriminant (Python + Sympy)
+
 26 octobre 2026 : ajout d'un PDF sur la suite de Sturm (Python + Sympy)
 
 23 juillet 2026 : ajout d'un PDF sur la convexité (Python + Sympy)
