@@ -1,4 +1,6 @@
-5 décembre 2026 : ajout d'un PDF sur le discriminant (Python + Sympy)
+6 décembre 2026 : ajout d'un PDF sur les pointeurs 1re partie (C)
+
+4 décembre 2026 : ajout d'un PDF sur le discriminant (Python + Sympy)
 
 26 octobre 2026 : ajout d'un PDF sur la suite de Sturm (Python + Sympy)
 
