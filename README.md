@@ -1,4 +1,6 @@
-6 décembre 2026 : ajout d'un PDF sur les pointeurs 1re partie (C)
+22 décembre 2026 : ajout d'un PDF sur les pointeurs partie 2/2 (C)
+
+6 décembre 2026 : ajout d'un PDF sur les pointeurs partie 1/2 (C)
 
 4 décembre 2026 : ajout d'un PDF sur le discriminant (Python + Sympy)
 
